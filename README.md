@@ -389,8 +389,6 @@ To evaluate how AI collects missing information and generates solutions based on
 
 ### Comparison of AI Tools
 
-## Comparison of AI Tools
-
 | Prompt Technique | ChatGPT | Microsoft Copilot |
 |---|---|---|
 | Zero-shot | ChatGPT provided a clear and detailed explanation of the Smart Irrigation system. | Copilot provided a concise explanation with relevant examples. |
@@ -407,10 +405,9 @@ To evaluate how AI collects missing information and generates solutions based on
 
 | Evaluation Criteria | ChatGPT | Microsoft Copilot |
 |---|---|---|
-| Obstacle Detection | Explained how AI detects trees and buildings using sensors. | Suggested practical methods for identifying obstacles. |
-| Route Planning | Provided detailed methods for selecting safe alternative routes. | Recommended simple and efficient navigation routes. |
-| Battery Management | Explained battery monitoring and return-to-home functions. | Suggested monitoring battery levels and safe landing. |
-
+| Reasoning | Provided detailed explanations and logical step-by-step answers. | Provided practical reasoning and concise solutions. |
+| Correctness | Gave technically relevant information and suitable suggestions. | Gave relevant information with practical recommendations. |
+| Token Usage | Used more tokens when providing detailed explanations. | Generally used fewer tokens with shorter responses. |
 
 ## Result
 
